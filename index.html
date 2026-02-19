@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="board-wrap">
+    <header class="board-header">
+      <h1>Kanban Board</h1>
+      <div class="add-task">
+        <input id="taskInput" placeholder="New task title" aria-label="New task title">
+        <select id="colSelect" aria-label="Column">
+          <option value="todo">To Do</option>
+          <option value="inprogress">In Progress</option>
+          <option value="done">Done</option>
+        </select>
+        <button id="addBtn" class="btn">Add</button>
+      </div>
+    </header>
+
+    <section class="board">
+      <div class="column" data-col="todo">
+        <h2>To Do</h2>
+        <div class="dropzone" id="todo"></div>
+      </div>
+
+      <div class="column" data-col="inprogress">
+        <h2>In Progress</h2>
+        <div class="dropzone" id="inprogress"></div>
+      </div>
+
+      <div class="column" data-col="done">
+        <h2>Done</h2>
+        <div class="dropzone" id="done"></div>
+      </div>
+    </section>
+
+    <footer class="muted">Drag tasks between columns. Data is saved locally.</footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
